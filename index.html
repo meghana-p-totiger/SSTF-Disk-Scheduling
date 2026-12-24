@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SSTF Disk Scheduling Simulator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>SSTF Disk Scheduling Simulator</h1>
+        <p>Shortest Seek Time First Algorithm</p>
+    </header>
+
+    <main>
+
+        <!-- Introduction Section -->
+        <section class="intro">
+
+            <h2>About SSTF Disk Scheduling</h2>
+
+            <p>
+                SSTF stands for Shortest Seek Time First.
+                It is a disk scheduling algorithm that selects
+                the disk request closest to the current head position.
+            </p>
+
+            <h3>How SSTF Works</h3>
+
+            <ol>
+                <li>Start from the initial disk head position.</li>
+                <li>Find the nearest pending disk request.</li>
+                <li>Move the disk head to that request.</li>
+                <li>Calculate the head movement.</li>
+                <li>Repeat until all requests are completed.</li>
+            </ol>
+
+            <h3>Formula</h3>
+
+            <p class="formula">
+                Head Movement = |Next Request - Current Head|
+            </p>
+
+        </section>
+
+        <!-- Input Section -->
+        <section class="input-section">
+
+            <h2>Simulation Input</h2>
+
+            <p class="input-description">
+                Enter the disk head position, disk requests
+                and disk size to start the SSTF scheduling simulation.
+            </p>
+
+            <div class="input-group">
+
+                <label for="head">Initial Head Position</label>
+
+                <input
+                    type="number"
+                    id="head"
+                    placeholder="Example: 53"
+                    min="0"
+                >
+
+            </div>
+
+            <div class="input-group">
+
+                <label for="requests">Disk Request Queue</label>
+
+                <input
+                    type="text"
+                    id="requests"
+                    placeholder="98, 183, 37, 122"
+                >
+
+            </div>
+
+            <div class="input-group">
+
+                <label for="diskSize">Total Number of Cylinders</label>
+
+                <input
+                    type="number"
+                    id="diskSize"
+                    placeholder="Example: 200"
+                    min="1"
+                >
+
+            </div>
+
+            <div class="buttons">
+
+                <button id="startBtn">Start Simulation</button>
+
+                <button id="resetBtn">Reset</button>
+
+            </div>
+
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section">
+
+            <h2>Simulation Results</h2>
+
+            <div id="status">
+                Enter the values and start the simulation.
+            </div>
+
+            <div id="visualization"></div>
+
+            <div id="sequence"></div>
+
+            <div id="movementTable"></div>
+
+            <div id="explanation"></div>
+
+            <div id="totalMovement"></div>
+
+            <div id="averageMovement"></div>
+
+            <div id="comparison"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h3>SSTF Disk Scheduling Simulator</h3>
+        <p>Operating Systems Mini Project</p>
+        <p>Developed by: Our Project Team</p>
+        <p>Department of Computer Science and Engineering</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

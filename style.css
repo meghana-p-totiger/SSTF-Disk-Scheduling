@@ -1,0 +1,460 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #123456, #176b87);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main Container */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Common Sections */
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+    color: #176b87;
+    margin-bottom: 20px;
+}
+
+/* Introduction Section */
+.intro {
+    padding: 30px;
+}
+
+.intro h2 {
+    font-size: 24px;
+}
+
+.intro h3 {
+    color: #176b87;
+    margin-top: 22px;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #475569;
+}
+
+.intro ol {
+    padding-left: 25px;
+    margin-bottom: 18px;
+}
+
+.intro ol li {
+    padding-left: 5px;
+    margin-bottom: 8px;
+    line-height: 1.7;
+}
+
+.intro .formula {
+    display: block;
+    padding: 15px;
+    margin-top: 10px;
+    background: #ecfeff;
+    border-left: 4px solid #176b87;
+    border-radius: 7px;
+    font-weight: bold;
+    color: #123456;
+}
+
+/* Input Section */
+.input-description {
+    color: #64748b;
+    margin-bottom: 22px;
+    line-height: 1.7;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.input-group input:hover,
+.input-group input:focus {
+    border-color: #176b87;
+}
+
+.input-group input:focus {
+    box-shadow: 0 0 4px rgba(23, 107, 135, 0.3);
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    background: #176b87;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #123456;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+#resetBtn {
+    background: #64748b;
+}
+
+#resetBtn:hover {
+    background: #475569;
+}
+
+/* Status */
+#status {
+    padding: 12px;
+    background: #eff6ff;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    color: #1e40af;
+}
+
+/* Result Sections */
+#visualization,
+#sequence,
+#movementTable,
+#totalMovement {
+    margin-top: 20px;
+}
+
+#sequence {
+    line-height: 2;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+/* Movement Table */
+#movementTable table,
+#comparison table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+#movementTable th,
+#movementTable td,
+#comparison th,
+#comparison td {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    text-align: center;
+}
+
+#movementTable th,
+#comparison th {
+    background: #176b87;
+    color: white;
+}
+
+/* Total Movement */
+#totalMovement {
+    font-size: 20px;
+    font-weight: bold;
+    color: #176b87;
+    padding: 15px;
+    background: #ecfeff;
+    border-radius: 7px;
+}
+
+/* Average Movement */
+#averageMovement {
+    margin-top: 15px;
+    padding: 15px;
+    background: #f0fdfa;
+    color: #176b87;
+    border-radius: 7px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* FCFS and SSTF Comparison */
+#comparison {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 10px;
+}
+
+#comparison h3 {
+    color: #176b87;
+    margin-bottom: 15px;
+}
+
+/* Disk Visualization */
+#visualization {
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#visualization h3,
+#sequence h3,
+#movementTable h3,
+#explanation h3 {
+    margin-bottom: 15px;
+    color: #176b87;
+}
+
+.disk-track-container {
+    margin-top: 25px;
+}
+
+.disk-track {
+    height: 12px;
+    background: #cbd5e1;
+    border-radius: 10px;
+    position: relative;
+    margin: 45px 12px 55px;
+}
+
+/* Current Disk Head */
+.disk-head-marker {
+    width: 22px;
+    height: 22px;
+    background: #e05a47;
+    border: 3px solid white;
+    border-radius: 50%;
+    position: absolute;
+    top: -5px;
+    transform: translateX(-50%);
+    transition: left 0.6s ease;
+    box-shadow: 0 0 0 3px #e05a4740;
+    z-index: 2;
+}
+
+.disk-head-label {
+    position: absolute;
+    top: -38px;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    font-size: 13px;
+    font-weight: bold;
+    color: #dc4938;
+}
+
+/* Disk Endpoints */
+.disk-endpoints {
+    display: flex;
+    justify-content: space-between;
+    color: #475569;
+    font-size: 13px;
+    margin-top: -38px;
+}
+
+/* Animation Information */
+.animation-info {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #176b87;
+}
+
+.disk-step {
+    text-align: center;
+    color: #475569;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* Request Markers */
+.request-marker {
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    background: #2563eb;
+    border: 2px solid white;
+    border-radius: 50%;
+    top: 20px;
+    transform: translateX(-50%);
+    z-index: 1;
+    transition: background 0.3s;
+}
+
+.request-marker.completed {
+    background: #16a34a;
+}
+
+.request-marker-label {
+    position: absolute;
+    top: 39px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: #334155;
+    white-space: nowrap;
+}
+
+/* Legend */
+.disk-legend {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+    font-size: 13px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.legend-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.legend-dot.pending {
+    background: #2563eb;
+}
+
+.legend-dot.completed {
+    background: #16a34a;
+}
+
+.legend-dot.current {
+    background: #e05a47;
+}
+
+/* Step-by-Step Explanation */
+#explanation {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f0fdfa;
+    border-radius: 10px;
+    border-left: 5px solid #176b87;
+}
+
+#explanation h3 {
+    color: #176b87;
+    margin-bottom: 15px;
+}
+
+.explanation-step {
+    padding: 10px;
+    margin-bottom: 8px;
+    background: white;
+    border-radius: 6px;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #123456;
+    color: white;
+    margin-top: 30px;
+}
+
+footer h3 {
+    margin-bottom: 8px;
+}
+
+footer p {
+    margin-top: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .disk-legend {
+        gap: 12px;
+    }
+
+    #movementTable th,
+    #movementTable td,
+    #comparison th,
+    #comparison td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}
